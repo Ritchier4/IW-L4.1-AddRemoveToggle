@@ -3,7 +3,7 @@
 const heading = document.querySelector("#heading");
 
 const changeBlue = (element) => {
-    element.target.classList.add("blue-text");
+    element.classList.add("blue-text");
     console.log(element);
 }
 
@@ -28,7 +28,7 @@ subheading.addEventListener("click", changeBlue(heading));
 const replyButton = document.querySelector("#reply-button");
 const replyMessage = document.querySelector("#reply-message");
 
-const hidden = () => {
+const hidden = (e) => {
     
     if(e.target.classList.contains("hidden")) {
         replyMessage.classList.add("hidden");
@@ -39,11 +39,7 @@ const hidden = () => {
 
 }
 
-const unhide = () => {
-    replyMessage.classList.add("hidden");
-}
-
-replyButton.addEventListener("click", removeHidden);
+replyButton.addEventListener("click", hidden(replyMessage));
 
 console.log(replyMessage.classList);
 console.log(replyButton.classList);
