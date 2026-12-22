@@ -32,9 +32,15 @@ Students will be able to:
 
 1. Find the `ID` for it and change the subheading "Today is September 1st" so that when it is clicked, it turns blue as well.
 
+✅
+
 2. There's currently a reply section with the `ID` `#reply-message` that has the class `hidden`. When the "Reply" button is clicked, remove this class name from the `#reply-message` div.
 
+✅
+
 3. Now that the reply section is open, the "Send Message" and "Cancel" button should both hide the section when clicked. In other words, when they're clicked, the hidden class should be added to the `#reply-message` div again.
+
+
 
 ### Medium Activities
 
